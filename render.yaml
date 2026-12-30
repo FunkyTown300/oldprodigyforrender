@@ -12,7 +12,7 @@ services:
     healthCheckPath: /status
     envVars:
       - key: FIREBASE_SERVICE_ACCOUNT
-        sync: false          # paste the service-account JSON here in the Render dashboard
+        sync: true         # paste the service-account JSON here in the Render dashboard
       - key: WORLD_COUNT
         value: "20"
       - key: WORLD_CAPACITY
